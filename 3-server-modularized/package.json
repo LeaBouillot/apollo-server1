@@ -10,9 +10,9 @@
   "author": "yalco",
   "license": "ISC",
   "dependencies": {
-    "apollo-server": "^2.19.0",
+    "apollo-server": "^3.13.0",
     "convert-csv-to-json": "^1.0.0",
     "graphql": "^15.4.0",
-    "lodash": "^4.17.21"
+    "lodash": "^4.17.23"
   }
 }
